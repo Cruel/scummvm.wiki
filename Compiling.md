@@ -18,4 +18,4 @@ To compile:
 
 There may be errors during the linking process because the configure script didn't properly define flags, you may need to modify line 6 of `config.mk` as follows:
 
-`LIBS += -lcitro3d -lctru -lm  -lvorbisidec `**`-logg`**` -lmad  -ljpeg  -lpng -lz  -lz -lfreetype `**`-lpng`**`
+`LIBS += -lcitro3d -lctru -lm  -lvorbisidec `**`-logg`**` -lmad  -ljpeg  -lpng -lz  -lz -lfreetype `**`-lpng`**
