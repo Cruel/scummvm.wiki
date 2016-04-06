@@ -7,6 +7,8 @@ The D-Pad and A/B/X/Y buttons have mirrored usage. So they do the same things de
 |B / D-down   |  ESC (skips cutscenes and such) |
 |L | Use virtual keyboard|
 |R | Toggle hover/drag modes|
+| Start | Open game menu |
+| Select | Exit to ScummVM launcher |
 
 ### Hover Mode
 When you use the touchscreen, you are simulating the mere moving of the mouse. You can click only with taps, meaning it is impossible to drag stuff or hold down a mouse button (some menus require this).
