@@ -10,7 +10,7 @@ To compile:
 
 - `make`
 
-Compile to specific formats to be used on the 3ds:
+Additionally compile to specific formats to be used on the 3ds:
 
 - `make scummvm.3dsx`
 
