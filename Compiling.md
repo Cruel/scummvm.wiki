@@ -18,6 +18,6 @@ Additionally compile to specific formats to be used on the 3ds:
 
 - `make scummvm.cia`
 
-**Warning**: This will include *all* game engines by default and will likely be too massive to run on the 3DS. Until dynamic modules are figured out, you should configure engines like this:
+**Warning**: This will include *all* game engines by default and will likely be too massive to run using the *.3dsx format. Until dynamic modules are figured out, you should configure engines like this:
 
 `./configure --host=3ds --disable-all-engines --enable-engine=scumm-7-8,myst,riven,sword1,sword2,sword25,sci,lure,sky,agi,agos`
