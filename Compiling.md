@@ -4,7 +4,7 @@ The prerequisites:
 
 - citro3d
 
-- *Somewhat optional:* portlibs listed [here](https://github.com/Cruel/scummvm/blob/e2b9572a83badb7084f5b54e1a7e108af8e327f6/configure#L2747). Many of these can potentially be disabled by making them equal to `no`. And by "portlib", I mean library compiled for usage on the 3DS.
+- *Optional:* You should compile third-party libraries for the 3ds (commonly referred to as *portlibs* in the devkitPRO community). Some games requires these to operate properly. The useful libraries include: zlib, libpng, libjpeg, freetype2, libmad, tremor, flac, faad
 
 To compile:
 
